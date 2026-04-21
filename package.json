@@ -1,0 +1,21 @@
+{
+  "name": "my-awesome-lib",
+  "version": "1.0.0",
+  "description": "Мини-библиотека для практической работы",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "webpack"
+  },
+  "author": "Любимов Вадим",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.27.1",
+    "@babel/preset-env": "^7.27.1",
+    "babel-loader": "^10.0.0",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1"
+  }
+}
